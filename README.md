@@ -2,7 +2,7 @@
 
 Data scientist and Kaggle Competitions Master. I build ML systems for a living and open-source tools for messy text, addresses and places.
 
-[brightertiger.xyz](https://www.brightertiger.xyz) · [resume](https://www.ujjwalsrao.xyz) · [Kaggle](https://www.kaggle.com/brightertiger) · [Substack](https://brightertiger.substack.com) · [Twitter](https://twitter.com/0xbrightertiger)
+[brightertiger.xyz](https://www.brightertiger.xyz) · [resume](https://www.ujjwalsrao.xyz) · [Kaggle](https://www.kaggle.com/brightertiger) · [Substack](https://brightertiger.substack.com) · [Google Scholar](https://scholar.google.com/citations?user=tf4MVAgAAAAJ) · [Twitter](https://twitter.com/0xbrightertiger)
 
 ## Open-source packages
 
